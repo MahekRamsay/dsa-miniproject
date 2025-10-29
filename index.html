@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Order Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Restaurant Order Management System</h1>
+
+    <div class="input-section">
+      <input type="number" id="orderID" placeholder="Enter Order ID">
+      <input type="text" id="customerName" placeholder="Enter Customer Name">
+      <input type="text" id="foodItem" placeholder="Enter Food Item">
+      <button onclick="addOrder()">Add Order</button>
+    </div>
+
+    <div class="buttons">
+      <button onclick="processOrder()">Process Order</button>
+      <button onclick="displayQueue()">Display Orders</button>
+    </div>
+
+    <div class="queue-display">
+      <h2>Current Orders in Queue</h2>
+      <ul id="orderList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
